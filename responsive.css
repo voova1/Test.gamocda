@@ -24,6 +24,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding-right: 24px;
   }
   .top > img {
     width: 327px;
@@ -39,5 +40,26 @@
     line-height: 30px;
     margin-top: 15px;
     margin-bottom: 32px;
+  }
+  form {
+    flex-direction: column;
+    padding: 24px;
+  }
+  #search {
+    width: 279px;
+    padding: 6px 16px;
+  }
+  #search-btn {
+    padding: 11px 91px;
+  }
+  .cards {
+    flex-direction: column;
+  }
+  .card {
+    text-align: center;
+  }
+  .circle {
+    left: 50%;
+    transform: translate(-50%);
   }
 }
