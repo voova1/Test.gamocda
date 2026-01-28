@@ -184,4 +184,51 @@ form {
 .card-3 {
   top: 88px;
 }
+.bot {
+  background-color: #3a3054;
+  padding: 57px 0;
+  text-align: center;
+}
 
+.bot > h2 {
+  color: #fff;
+  margin-bottom: 32px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: -1px;
+}
+
+footer {
+  background-color: #232127;
+  padding: 72px 165px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer-nav {
+  display: flex;
+  gap: 78px;
+  align-items: flex-start;
+  width: fit-content;
+}
+.footer-nav > ul {
+  width: fit-content;
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.footer-nav > ul > li > a {
+  color: #b5b5b5;
+  text-decoration: none;
+}
+.nav-heading {
+  color: #fff !important;
+  margin-bottom: 12px;
+}
+.social-icons {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  height: fit-content;
+}
